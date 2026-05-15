@@ -1,0 +1,8 @@
+[{
+  "_id": {
+    "$oid": "6a070ed0d1213a1ad8c9ead9"
+  },
+  "username": "admin",
+  "password": "$2b$10$HTfId1bHMndfGBzbjEH4FOzjscIxdx0cU9ejbvM2xao9JMzKxzNmq",
+  "__v": 0
+}]

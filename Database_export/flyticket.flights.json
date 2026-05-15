@@ -1,0 +1,21 @@
+[{
+  "_id": {
+    "$oid": "6a072101a00885c5f3e32e79"
+  },
+  "from_city": {
+    "$oid": "6a07124240b910b2319561cf"
+  },
+  "to_city": {
+    "$oid": "6a07124240b910b2319561d4"
+  },
+  "departure_time": {
+    "$date": "2026-12-12T13:20:00.000Z"
+  },
+  "arrival_time": {
+    "$date": "2026-12-12T14:40:00.000Z"
+  },
+  "price": 150,
+  "seats_total": 90,
+  "seats_available": 89,
+  "__v": 0
+}]

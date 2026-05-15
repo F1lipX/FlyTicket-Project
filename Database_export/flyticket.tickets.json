@@ -1,0 +1,12 @@
+[{
+  "_id": {
+    "$oid": "6a07262cd012c2debe124815"
+  },
+  "passenger_name": "Fi",
+  "passenger_surname": "Li",
+  "identity_number": "1234567789",
+  "flight_id": {
+    "$oid": "6a072101a00885c5f3e32e79"
+  },
+  "__v": 0
+}]
