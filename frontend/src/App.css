@@ -1,0 +1,189 @@
+.home-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 50px;
+}
+
+.search-card {
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  width: 400px;
+}
+
+.form-group {
+  margin-bottom: 15px;
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group select, .form-group input {
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+.search-btn {
+  width: 100%;
+  padding: 12px;
+  background: #003580;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+}
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background-color: #003580; /* Dark Blue */
+  color: white;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.navbar .logo a {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: white;
+  text-decoration: none;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+  font-weight: 500;
+  transition: opacity 0.3s;
+}
+
+.nav-links a:hover {
+  opacity: 0.8;
+}
+
+.admin-link {
+  background-color: #feba02; /* Yellow/Gold */
+  color: #003580 !important;
+  padding: 8px 15px;
+  border-radius: 5px;
+}
+.admin-login-container { display: flex; justify-content: center; margin-top: 50px; }
+.login-card { background: white; padding: 30px; border-radius: 10px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); display: flex; flex-direction: column; gap: 10px; }
+.login-card input { padding: 10px; border: 1px solid #ddd; border-radius: 5px; }
+.login-card button { padding: 10px; background: #003580; color: white; border: none; border-radius: 5px; cursor: pointer; }
+
+.add-flight-form { background: #fff; padding: 20px; border-radius: 10px; display: flex; flex-direction: column; gap: 15px; max-width: 500px; margin: 20px auto; box-shadow: 0 4px 10px rgba(0,0,0,0.05); }
+.add-flight-form select, .add-flight-form input { padding: 8px; border-radius: 4px; border: 1px solid #ccc; }
+
+/* --- STYLE STRONY GŁÓWNEJ I WYSZUKIWARKI --- */
+.home-page {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 50px;
+    padding: 0 20px;
+}
+
+.search-section {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    width: 100%;
+    max-width: 800px;
+    margin-bottom: 30px;
+}
+
+.search-section h2 {
+    text-align: center;
+    color: #003580;
+    margin-bottom: 20px;
+}
+
+.search-bar {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    align-items: center;
+}
+
+.search-bar select, .search-bar input {
+    padding: 12px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    flex: 1; /* Sprawia, że elementy rozciągają się równomiernie */
+    font-size: 1rem;
+}
+
+.search-bar button {
+    padding: 12px 25px;
+    background: #003580;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 1rem;
+    transition: background 0.3s;
+}
+
+.search-bar button:hover {
+    background: #feba02;
+    color: #003580;
+}
+
+/* --- STYLE WYNIKÓW WYSZUKIWANIA --- */
+.results-section {
+    width: 100%;
+    max-width: 800px;
+}
+
+.flight-card {
+    background: white;
+    padding: 20px 30px;
+    margin: 10px 0;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    border-left: 5px solid #feba02;
+}
+
+.flight-card h4 {
+    margin: 0 0 10px 0;
+    font-size: 1.2rem;
+    color: #333;
+}
+
+.flight-card p {
+    margin: 5px 0;
+    color: #666;
+}
+
+.flight-card button {
+    background: #feba02;
+    color: #003580;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: transform 0.2s;
+}
+
+.flight-card button:hover {
+    transform: scale(1.05);
+}
+/* --- STYLE REZERWACJI --- */
+.booking-container { display: flex; justify-content: center; margin-top: 50px; }
+.booking-card { background: white; padding: 40px; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.1); width: 100%; max-width: 500px; }
+.booking-card h2 { color: #003580; text-align: center; margin-bottom: 20px; }
+.flight-summary { background: #f0f7ff; padding: 15px; border-radius: 8px; margin-bottom: 25px; border-left: 4px solid #feba02; }
+.flight-summary h3 { margin: 0 0 10px 0; color: #333; }
+.booking-form { display: flex; flex-direction: column; gap: 15px; }
+.booking-form input { padding: 12px; border: 1px solid #ccc; border-radius: 5px; font-size: 1rem; }
+.booking-form button { padding: 15px; background: #feba02; color: #003580; border: none; border-radius: 5px; font-weight: bold; font-size: 1.1rem; cursor: pointer; transition: 0.3s; }
+.booking-form button:hover { background: #e0a800; }
